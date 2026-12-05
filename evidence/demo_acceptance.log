@@ -1,0 +1,19 @@
+== demo on: postgresql ==
+
+[AC1] saving a bad code must fail
+  rejected 3F-A01-7   -> WorkstationError
+  rejected 3f-a01-07  -> WorkstationError
+  rejected 3FA01-07   -> WorkstationError
+  rejected 3F-A01-00  -> WorkstationError
+  rows for unit after bad attempts: 0 (expected 0)
+
+[AC2] 8-workstation office -> 8 workstations
+  requested=8 created=8 existed=0
+  codes: ['3F-A01-01', '3F-A01-02', '3F-A01-03', '3F-A01-04', '3F-A01-05', '3F-A01-06', '3F-A01-07', '3F-A01-08']
+  rows in DB for unit: 8 -> ['3F-A01-01', '3F-A01-02', '3F-A01-03', '3F-A01-04', '3F-A01-05', '3F-A01-06', '3F-A01-07', '3F-A01-08']
+
+[AC3] repeat generation must not duplicate
+  second run requested=8 created=0 existed=8
+  rows after second run: 8 distinct: 8
+
+DONE

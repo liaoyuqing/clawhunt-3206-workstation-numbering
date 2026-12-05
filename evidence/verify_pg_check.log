@@ -1,0 +1,7 @@
+PASS valid code accepted by storage layer
+PASS storage layer rejected bad code: 3F-A01-7
+PASS storage layer rejected bad code: 3f-a01-08
+PASS storage layer rejected bad code: 03F-A01-09
+PASS storage layer rejected bad code: 3F-A1-10
+PASS storage layer rejected duplicate live code
+RESULT: OK

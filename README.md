@@ -88,7 +88,7 @@ unique index.
 
 ```bash
 export DATABASE_URL="postgresql+psycopg://<user>:<password>@<host>:<port>/<db>"
-uvicorn app.main:app --host 0.0.0.0 --port 8000
+uvicorn app.main:app --port 8000
 ```
 
 Create one workstation:
